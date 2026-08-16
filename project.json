@@ -1,0 +1,17 @@
+{
+  "number": 416,
+  "name": "school-attendance-auditor",
+  "title": "School Attendance Auditor",
+  "niche": "attendance pattern support planning",
+  "target_user": "education coordinators",
+  "primary_skill": "Pandas analytics",
+  "secondary_skills": "Auditor, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "check inputs against rules and produce remediation actions for attendance pattern support planning.",
+  "input_data": "structured input records",
+  "expected_output": "audit report with failed rules",
+  "uniqueness": "Domain school-attendance addresses attendance pattern support planning; workflow auditor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 42,
+  "workflow_index": 6
+}
